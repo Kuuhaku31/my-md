@@ -1,0 +1,12 @@
+services:
+  text-editor:
+    build: .
+    container_name: nextcloud-text-editor
+    restart: unless-stopped
+    ports:
+      - "13304:13304"
+    environment:
+      NEXTCLOUD_URL: ${NEXTCLOUD_URL}
+      NEXTCLOUD_USER: ${NEXTCLOUD_USER}
+      NEXTCLOUD_PASSWORD: ${NEXTCLOUD_PASSWORD}
+      MAX_FILE_BYTES: 2097152

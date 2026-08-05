@@ -1,0 +1,16 @@
+{
+  "name": "nextcloud-bytemd-editor",
+  "private": true,
+  "scripts": {
+    "build": "vite build web --outDir ../dist --emptyOutDir"
+  },
+  "dependencies": {
+    "@bytemd/plugin-gfm": "1.22.0",
+    "@bytemd/plugin-highlight": "1.22.0",
+    "bytemd": "1.22.0",
+    "highlight.js": "11.11.1"
+  },
+  "devDependencies": {
+    "vite": "8.1.5"
+  }
+}
